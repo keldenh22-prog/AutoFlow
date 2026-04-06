@@ -1,0 +1,15 @@
+# Environment — never commit API keys
+backend/.env
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Node
+frontend/node_modules/
+frontend/.next/
+
+# OS
+.DS_Store
